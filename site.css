@@ -39,8 +39,8 @@ a:hover { color: var(--red); }
 .banner { margin: 0; }
 .banner img { width: 100%; height: min(80vh, 62vw); object-fit: cover; object-position: 52% 36%; }
 .bigname { padding-top: clamp(10px, 1.4vw, 18px); }
-.bigname h1 { margin: 0; font-weight: 500; font-size: clamp(56px, 13.4vw, 236px); line-height: .84; letter-spacing: -.055em; white-space: nowrap; transform: translateX(-.04em); }
-.bigname .meta { display: flex; justify-content: space-between; margin-top: 12px; padding-bottom: 12px; }
+.bigname h1 { margin: 0; font-weight: 500; font-size: clamp(56px, 12vw, 212px); line-height: .84; letter-spacing: -.055em; white-space: nowrap; transform: translateX(-.04em); }
+.bigname .meta { display: flex; justify-content: space-between; margin-top: clamp(14px, 3vw, 54px); padding-bottom: 12px; }
 .bigname .homenav { font-size: 13px; }
 .homenav a { padding: 2px 0; border-bottom: 1px solid currentColor; }
 .contact h2 a { border-bottom: 2px solid currentColor; }
