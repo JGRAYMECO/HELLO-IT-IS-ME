@@ -101,7 +101,7 @@ a.row:hover h3, a.row:hover .meta { color: var(--red); }
 .contact .mail a:hover { color: var(--red); }
 .contact p { grid-column: 4 / span 6; margin: 0 0 12px; }
 .contact-groups { margin-top: clamp(40px, 6vw, 80px); }
-.contact-group li { grid-template-columns: 9.5em 1fr; }
+.contact-group li { grid-template-columns: 14em 1fr; }
 .contact-group li.lede-row { grid-template-columns: 1fr; color: var(--mute); }
 .contact-group .src a:hover { color: var(--red); }
 .contact-group .src a { overflow-wrap: anywhere; }
