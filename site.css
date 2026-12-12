@@ -100,6 +100,12 @@ a.row:hover h3, a.row:hover .meta { color: var(--red); }
 .contact .mail { grid-column: 4 / span 9; font-weight: 500; font-size: clamp(20px, 1.8vw, 28px); line-height: 1.2; letter-spacing: -.015em; margin: 0 0 16px; word-break: break-word; }
 .contact .mail a:hover { color: var(--red); }
 .contact p { grid-column: 4 / span 6; margin: 0 0 12px; }
+.contact-groups { margin-top: clamp(40px, 6vw, 80px); }
+.contact-group li { grid-template-columns: 9.5em 1fr; }
+.contact-group li.lede-row { grid-template-columns: 1fr; color: var(--mute); }
+.contact-group .src a:hover { color: var(--red); }
+.contact-group .src a { overflow-wrap: anywhere; }
+@media (max-width: 860px) { .contact-group li { grid-template-columns: 1fr; } .contact-group .yr { line-height: 1.6; } }
 
 /* Footer */
 footer { padding-top: 12px; padding-bottom: 28px; }
@@ -202,3 +208,5 @@ footer .c4 { text-align: right; }
 .essay blockquote p { font-size: clamp(19px, 1.5vw, 22px); line-height: 1.4; letter-spacing: -.01em; }
 .essay a { border-bottom: 1px solid var(--hair); }
 .essay a:hover { border-bottom-color: currentColor; }
+#publicity .book-details a { overflow-wrap: anywhere; }
+@media (max-width: 860px) { #publicity .book-details { grid-template-columns: 1fr; gap: 4px; } #publicity .book-details dd { margin: 0 0 14px; } }
