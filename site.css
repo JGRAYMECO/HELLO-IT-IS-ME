@@ -231,20 +231,26 @@ footer .c4 { text-align: right; }
 .newsletter .meta { grid-column: 1 / span 3; }
 .nl-body { grid-column: 4 / span 7; }
 .nl-body h2 { margin: 0 0 6px; font-weight: 500; font-size: clamp(22px, 2vw, 32px); line-height: 1.15; letter-spacing: -.02em; }
-.nl-form { display: flex; gap: 12px; align-items: stretch; max-width: 560px; }
+.nl-form { max-width: 560px; }
+.nl-form .formkit-fields { display: flex; gap: 12px; align-items: stretch; }
 .nl-form input { flex: 1; min-width: 0; font: inherit; font-size: 17px; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; padding: 10px 0; }
 .nl-form input::placeholder { color: var(--mute); }
 .nl-form input:focus { outline: none; border-bottom-color: var(--red); box-shadow: 0 1px 0 var(--red); }
 .nl-form button { font: 400 12px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--paper); background: var(--ink); border: 0; border-radius: 0; padding: 0 20px; cursor: pointer; }
 .nl-form button:hover, .nl-form button:focus-visible { background: var(--red); }
-.nl-form button:disabled { opacity: .6; cursor: default; }
+.nl-form button[data-active] { opacity: .6; cursor: default; }
+.nl-form .formkit-spinner { display: none; }
+.nl-form .formkit-alert { list-style: none; margin: 0 0 12px; padding: 0; font-size: 14px; }
+.nl-form .formkit-alert:empty { display: none; }
+.nl-form .formkit-alert-error { color: var(--red); }
+.nl-form .formkit-alert-success { font-size: 17px; color: var(--ink); padding: 10px 0; border-bottom: 1px solid var(--ink); }
 .nl-note { margin: 12px 0 0; color: var(--mute); font-size: 14px; }
 .nl-note.nl-done { color: var(--ink); font-size: 17px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 860px) {
   .newsletter .meta, .nl-body { grid-column: 1 / -1; }
   .newsletter .meta { margin-bottom: 14px; }
-  .nl-form { flex-direction: column; }
+  .nl-form .formkit-fields { flex-direction: column; }
   .nl-form button { padding: 14px 20px; }
 }
 .nl-sub { margin: 0 0 22px; font-size: 17px; }
