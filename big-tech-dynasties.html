@@ -85,6 +85,7 @@
 <article class="wrap">
 <section class="grid body-sec toc" aria-label="On this page"><div class="meta">On this page</div><div class="content"><ol>
 <li><a href="#praise">Praise for <em>Big Tech Dynasties</em></a></li>
+<li><a href="#reading">Watch a reading from the book</a></li>
 <li><a href="#about-the-book">What is the book about?</a></li>
 <li><a href="#why-dynasties">Why “dynasties”?</a></li>
 <li><a href="#governing-power">How does Big Tech exercise governing power?</a></li>
@@ -98,6 +99,14 @@
 <section class="grid body-sec" id="praise"><h2 class="side">Praise for <em>Big Tech Dynasties</em></h2><div class="content">
 <blockquote class="praise"><p>“It’s a rare academic book that can make me laugh.”</p><footer>— Professor Philip Schlesinger</footer></blockquote>
 <blockquote class="praise"><p>“This is Big Tech as seen from outside its own mythology.”</p><footer>— Professor Peng Hwa Ang</footer></blockquote>
+</div></section>
+<section class="grid body-sec" id="reading"><h2 class="side">Watch a reading from the book</h2><div class="content">
+  <div class="media-item">
+    <div class="media-meta meta">Chapter 12 · Off with Their Heads! (And Other Ideas)</div>
+    <h3>‘Not here to f*** spiders’ and America’s free speech problem</h3>
+    <p>I read from <em>Big Tech Dynasties</em> on free speech in Australia and the United States, what Australian football can teach Silicon Valley, and why a genuinely free internet requires more than unrestricted speech.</p>
+    <a class="yt" href="https://www.youtube.com/watch?v=IOTSABzdyVo" data-yt="IOTSABzdyVo"><img src="https://i.ytimg.com/vi/IOTSABzdyVo/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720"><span class="play">Play video</span></a>
+  </div>
 </div></section>
 <section class="grid body-sec" id="about-the-book"><h2 class="side">What is <em>Big Tech Dynasties</em> about?</h2><div class="content"><p>Google, Apple, Microsoft, Meta and Amazon shape how we work, communicate, shop, learn and take part in public life. They are products of platform capitalism, firms that grew by capturing network effects and data. <em>Big Tech Dynasties</em> shows that they also follow a far older pattern of power: the dynasty.</p>
       <p>The book traces how each company built and sustains its dominance, the spectacle that surrounds it, and the forces that could bring about its decline. It ends with democratic pushback, highlighting Australia’s role as an unexpected leader in overseeing Big Tech, and proposes an agenda other nations can use to regain democratic control.</p></div></section>
@@ -162,6 +171,21 @@
     <div class="c4"><a href="#main">Back to top ↑</a></div>
   </div>
 </footer>
+<script>
+document.querySelectorAll('a.yt[data-yt]').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var id = a.dataset.yt, start = a.dataset.start ? '&start=' + a.dataset.start : '';
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0' + start;
+    f.title = a.closest('.media-item').querySelector('h3').textContent;
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    f.className = 'yt-frame';
+    a.replaceWith(f);
+  });
+});
+</script>
 <script src="https://f.convertkit.com/ckjs/ck.5.js" defer></script>
 </body>
 </html>
