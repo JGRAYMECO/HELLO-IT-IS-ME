@@ -255,11 +255,7 @@ footer .c4 { text-align: right; }
 }
 .nl-sub { margin: 0 0 22px; font-size: 17px; }
 
-/* Reading clip: links and transcript */
+/* Reading clip: links */
 .body-sec .reading-links { align-items: center; margin: 18px 0 0; }
 .body-sec .reading-links .btn { color: var(--paper); border-bottom: 0; }
 .body-sec .reading-links .btn:hover { background: var(--red); color: var(--paper); }
-.transcript { margin-top: 22px; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
-.transcript summary { cursor: pointer; padding: 12px 0; font: 400 12px/1.45 var(--mono); letter-spacing: .02em; text-transform: uppercase; }
-.transcript summary:hover { color: var(--red); }
-.transcript p:last-child { margin-bottom: 18px; }
