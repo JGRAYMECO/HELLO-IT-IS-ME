@@ -259,3 +259,4 @@ footer .c4 { text-align: right; }
 .body-sec .reading-links { align-items: center; margin: 18px 0 0; }
 .body-sec .reading-links .btn { color: var(--paper); border-bottom: 0; }
 .body-sec .reading-links .btn:hover { background: var(--red); color: var(--paper); }
+.essay .essay-subhead { margin: 44px 0 18px; font-size: clamp(24px, 2.2vw, 34px); }
